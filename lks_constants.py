@@ -14,7 +14,7 @@ HAND_SEED = 20                                           # Zufalls-Seed des Hand
 BUDGET_REFERENZ_FLIPS = 300000                           # Budgets der vorgerechneten Messreihen (tools/messungen.py)
 BUDGET_REFERENZ_KONFLIKTE = 20000
 PROBSAT_SEEDS_REFERENZ = (1, 2, 3)                       # Zufalls-Seeds der probSAT-Läufe je Formel in den Zufallsreihen
-CB_ALT = 2.06                                            # Vergleichswert der Robustheitszeile (aus dem Gedächtnis gewählt, nicht aus dem Papier)
+CB_ALT = 2.06                                            # gewählter Vergleichswert der Robustheitszeile, steht nicht im Papier
 
 # --- Schritt für Schritt -------------------------------------------------------------------------------------------------------------------
 FORMEL_HAND = "Handbeispiel (n = 5, 7 Klauseln)"

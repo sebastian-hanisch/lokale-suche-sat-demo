@@ -110,7 +110,7 @@ with st.expander("So funktioniert probSAT", expanded=True):
 5. **Aufhören.** Sobald keine Klausel verletzt ist, ist die Belegung ein Modell. Reicht das Budget an Umdrehungen nicht, endet der Lauf mit „unbekannt“: Ein Lauf ohne Lösung beweist nicht, dass es keine gibt.
 
 Die Parameter cb = 2,3 und ε = 0,9 sind die Voreinstellung (cb nach Balint und Schöning 2012 für 3-SAT ohne Make-Anteil; ε = 0,9 ist die Voreinstellung der Kern-Fassung dieser Demo, das
-Papier verwendet nach der Prüfung am Preprint ε = 1; die Wirkung von ε ist in der Demo nicht gemessen). In der Seitenleiste lassen sich beide ändern; die vorgerechneten Messreihen stehen fest auf diesen Voreinstellungen.
+Papier verwendet in seinen Versuchen ε = 1; die Wirkung von ε ist in der Demo nicht gemessen). In der Seitenleiste lassen sich beide ändern; die vorgerechneten Messreihen stehen fest auf diesen Voreinstellungen.
         """
     )
 
@@ -128,7 +128,7 @@ with st.sidebar:
     flips = st.select_slider("Budget (Umdrehungen)", C.FLIP_OPTIONEN, key="flips", format_func=E.zahl,
                              help="Obergrenze der Umdrehungen je Lauf. Die vorgerechneten Messreihen stehen fest auf 300.000; Schritt für Schritt zeigt höchstens 2.000.")
     cb = st.select_slider("Exponent cb", C.CB_OPTIONEN, key="cb", format_func=E.dez,
-                          help="Gewicht (ε + break)^(−cb): je größer cb, desto stärker bevorzugt probSAT Variablen ohne Schaden. 2,3 nach Balint/Schöning (3-SAT, ohne Make-Anteil); 2,06 ist ein früher gewählter Vergleichswert.")
+                          help="Gewicht (ε + break)^(−cb): je größer cb, desto stärker bevorzugt probSAT Variablen ohne Schaden. 2,3 nach Balint/Schöning (3-SAT, ohne Make-Anteil); 2,06 ist ein gewählter Vergleichswert der Robustheitszeile, er stammt nicht aus dem Papier.")
     eps = st.select_slider("ε", C.EPS_OPTIONEN, key="eps", format_func=E.dez,
                            help="Verhindert Gewicht unendlich bei break = 0 und bestimmt, wie viel Gewicht ein Schaden von 0 gegenüber 1 bekommt.")
     st.markdown("**CDCL**")

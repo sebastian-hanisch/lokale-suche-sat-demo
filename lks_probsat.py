@@ -1,5 +1,5 @@
 # Kopie des Kern-Moduls probsat.py der Linie "SAT und Constraint Programming" (sat-cp-planung/kern/probsat.py, Kern-Version 8caf126238c62c92).
-# Nur die Importe der Geschwistermodule sind auf das Präfix lks_ umgestellt; sonst wörtlich (tests/test_kern_kopien.py prüft das).
+# Nur die Importe der Geschwistermodule sind auf das Präfix lks_ umgestellt; sonst wörtlich (tests/test_kern_kopien.py prüft das). Berichtigung zum Docstring: ε = 0,9 stammt nicht aus dem Papier; Balint/Schöning verwenden ε = 1 (Abschnitt 2.2), cb = 2,3 stimmt.
 """probSAT des Kern-Pakets: stochastische lokale Suche (Balint/Schöning 2012), nur für Erfüllbarkeit.
 
 In jedem Schritt wird eine verletzte Klausel gewählt und aus ihr eine Variable mit Wahrscheinlichkeit proportional zu
