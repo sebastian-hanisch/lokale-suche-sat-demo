@@ -22,7 +22,7 @@ Demo der Linie **SAT und Constraint Programming** in der „Konzepte“-Reihe f�
 | Baustein | Datei | Anmerkung |
 |---|---|---|
 | probSAT mit Spur, Verlauf, Zähler | `lks_algorithm.py` | eigener Code; läuft Zug um Zug wie die Kern-Kopie (Flips, Lesezugriffe, Modell gleich, `tests/test_algorithm.py`) und liefert dazu das Protokoll je Umdrehung |
-| probSAT (Kern) | `lks_probsat.py` | **wörtliche Kopie** des Kern-Moduls `probsat.py` der Linie (Kern-Version 8caf126238c62c92); nur der Import ist auf `lks_rng` umgestellt (`tests/test_kern_kopien.py`); die Messreihen rechnen mit ihr |
+| probSAT (Kern) | `lks_probsat.py` | **wörtliche Kopie** des Kern-Moduls `probsat.py` der Linie (Kern-Version 1e7ee28388aeb7c0); nur der Import ist auf `lks_rng` umgestellt (`tests/test_kern_kopien.py`); die Messreihen rechnen mit ihr |
 | CDCL | `lks_cdcl.py` | Kopie des Kern-Moduls `cdcl.py` (832b2c10dfdea62d) |
 | SplitMix64 | `lks_rng.py` | Kopie des Kern-Moduls `rng.py` (5d5d8f45d0e1eddf) |
 | Instanzerzeuger | `lks_instanzen.py` | Kopie des Kern-Moduls `instanzen.py` (6795de796b66fff8) |

@@ -1,10 +1,10 @@
-# Kopie des Kern-Moduls probsat.py der Linie "SAT und Constraint Programming" (sat-cp-planung/kern/probsat.py, Kern-Version 8caf126238c62c92).
-# Nur die Importe der Geschwistermodule sind auf das Präfix lks_ umgestellt; sonst wörtlich (tests/test_kern_kopien.py prüft das). Berichtigung zum Docstring: ε = 0,9 stammt nicht aus dem Papier; Balint/Schöning verwenden ε = 1 (Abschnitt 2.2), cb = 2,3 stimmt.
+# Kopie des Kern-Moduls probsat.py der Linie "SAT und Constraint Programming" (sat-cp-planung/kern/probsat.py, Kern-Version 1e7ee28388aeb7c0).
+# Nur die Importe der Geschwistermodule sind auf das Präfix lks_ umgestellt; sonst wörtlich (tests/test_kern_kopien.py prüft das).
 """probSAT des Kern-Pakets: stochastische lokale Suche (Balint/Schöning 2012), nur für Erfüllbarkeit.
 
 In jedem Schritt wird eine verletzte Klausel gewählt und aus ihr eine Variable mit Wahrscheinlichkeit proportional zu
 (ε + break)^(−cb), wobei break die Zahl der Klauseln ist, die durch das Umdrehen falsch würden (polynomielle Gewichtung für 3-SAT,
-cb = 2,3 und ε = 0,9 nach dem Papier). Zufall nur über SplitMix64. Ohne Lösung im Flip-Budget heißt „unbekannt“, nie „unerfüllbar“.
+cb = 2,3 nach dem Papier; ε = 0,9 ist eine eigene Wahl, Balint/Schöning verwenden ε = 1, Abschnitt 2.2). Zufall nur über SplitMix64. Ohne Lösung im Flip-Budget heißt „unbekannt“, nie „unerfüllbar“.
 Aufwand: Flips und Literal-Lesezugriffe (Zählung der Klauseln beim Break-Bestimmen und beim Umdrehen).
 """
 from dataclasses import dataclass

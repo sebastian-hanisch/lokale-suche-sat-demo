@@ -103,7 +103,7 @@ def main():
     daten = {
         "meta": {"skript": "tools/messungen.py", "cdcl_budget": CDCL_BUDGET, "flip_budget": FLIP_BUDGET, "cb": CB, "eps": EPS, "cb_alt": CB_ALT,
                  "probsat_seeds": list(PROBSAT_SEEDS), "formel_seeds": list(FORMEL_SEEDS), "rampen_seeds": list(RAMPEN_SEEDS),
-                 "kern": {"cdcl": "832b2c10dfdea62d", "probsat": "8caf126238c62c92", "rng": "5d5d8f45d0e1eddf", "instanzen": "6795de796b66fff8"},
+                 "kern": {"cdcl": "832b2c10dfdea62d", "probsat": "1e7ee28388aeb7c0", "rng": "5d5d8f45d0e1eddf", "instanzen": "6795de796b66fff8"},
                  "einheit": "Literal-Lesezugriffe (CDCL: gelesene Literale der Propagation; probSAT: Break-Zählung und Umdrehen), nie Sekunden"},
         "struktur": messe_struktur(schnell),
         "zufall": messe_zufall(schnell),

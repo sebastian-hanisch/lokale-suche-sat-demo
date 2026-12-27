@@ -16,7 +16,7 @@ from lks_rng import SplitMix64
 
 ROOT = Path(__file__).resolve().parent.parent
 KERN = ROOT.parent / "sat-cp-planung" / "kern"
-VERSION = {"rng": "5d5d8f45d0e1eddf", "instanzen": "6795de796b66fff8", "cdcl": "832b2c10dfdea62d", "probsat": "8caf126238c62c92"}
+VERSION = {"rng": "5d5d8f45d0e1eddf", "instanzen": "6795de796b66fff8", "cdcl": "832b2c10dfdea62d", "probsat": "1e7ee28388aeb7c0"}
 
 
 def _lies(pfad: Path) -> str:

@@ -23,7 +23,7 @@ def test_meta_und_kern_versionen(daten):
     assert m["cdcl_budget"] == C.BUDGET_REFERENZ_KONFLIKTE == 20000 and m["flip_budget"] == C.BUDGET_REFERENZ_FLIPS == 300000
     assert (m["cb"], m["eps"], m["cb_alt"]) == (2.3, 0.9, 2.06) and m["probsat_seeds"] == [1, 2, 3]
     assert m["formel_seeds"] == list(range(8000, 8012)) and m["rampen_seeds"] == list(range(500, 510))
-    assert m["kern"] == {"cdcl": "832b2c10dfdea62d", "probsat": "8caf126238c62c92", "rng": "5d5d8f45d0e1eddf", "instanzen": "6795de796b66fff8"}
+    assert m["kern"] == {"cdcl": "832b2c10dfdea62d", "probsat": "1e7ee28388aeb7c0", "rng": "5d5d8f45d0e1eddf", "instanzen": "6795de796b66fff8"}
     assert m["skript"] == "tools/messungen.py"
 
 
